@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Update 14/12 · completo</title>
+<title>Update 15/12</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
@@ -102,11 +102,30 @@
   .note{color:var(--mut);font-size:12px;}
   .card{scroll-margin-top:14px;}
   .tag.exp{color:#f2c4bb;border:1px solid rgba(224,90,80,.5);background:rgba(224,90,80,.09);}
+
+  .top{position:sticky;top:0;z-index:5;background:rgba(7,8,10,.86);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line);}
+  .top .in{max-width:1280px;margin:0 auto;padding:12px 28px;display:flex;align-items:center;gap:18px;flex-wrap:wrap;}
+  .top h1{font-size:16px;font-weight:600;letter-spacing:-.01em;color:#fff;margin-right:auto}
+  .tabs{display:flex;gap:6px}
+  .tabs button{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.08em;color:var(--mut);background:transparent;border:1px solid rgba(255,255,255,.14);border-radius:999px;padding:7px 14px;cursor:pointer;display:flex;align-items:center;gap:8px;transition:color .15s,border-color .15s,background .15s}
+  .tabs button:hover{color:#fff;border-color:rgba(255,255,255,.3)}
+  .tabs button.on{color:#f3e6c0;border-color:rgba(224,178,77,.55);background:rgba(224,178,77,.10)}
+  .tabs .hj{font-size:9px;letter-spacing:.1em;text-transform:uppercase;color:#07080a;background:#f3d488;border-radius:999px;padding:2px 7px}
+  .lk{color:#f3e6c0;text-decoration:underline;text-decoration-color:rgba(243,230,192,.35);text-underline-offset:2px}.lk:hover{color:#fff}
+  .dia{display:none}.dia.on{display:block}
+  .await{margin:0 0 14px;padding:12px 16px;border:1px dashed rgba(224,178,77,.4);border-radius:12px;color:#f3e6c0;font-size:13px;background:rgba(224,178,77,.06)}
+  #dia-1512 .card .v .dash{display:inline-block}
 </style>
 </head>
 <body>
+<div class="top"><div class="in"><h1>Update de funis</h1>
+  <div class="tabs" role="tablist">
+    <button type="button" role="tab" data-dia="dia-1412">14/12</button>
+    <button type="button" role="tab" data-dia="dia-1512">15/12 <span class="hj">hoje</span></button>
+  </div></div></div>
 <div class="wrap"><div class="bgfx"></div>
 <div class="page">
+<div id="dia-1412" class="dia">
   <div class="grid">
 
     <div id="card-ralph" class="card">
@@ -371,6 +390,140 @@
   </div>
 </div>
 </div>
+<div id="dia-1512" class="dia">
+  <div class="await">Update de 15/12. Campos em branco não tiveram leitura hoje. Em Futhold, Pareto e Kevin, vale o último dado conhecido; o Ralph ficou sem acessos válidos no Lisa.</div>
+  <div class="grid">
+<div id="n-ralph" class="card">
+      <div class="ch">
+        <div class="nm"><span class="st eq"></span>Ralph</div>
+        <div class="right"><span class="dt">15/12</span></div>
+      </div>
+      <div class="rows">
+        <div class="l">Rotação</div><div class="v"><span class="mut">sem leitura hoje</span><span class="ln">o Lisa não retornou acessos válidos (0 de 60)</span></div>
+        <div class="l">Página/front</div><div class="v"><span class="dash"></span></div>
+        <div class="l">Ads ativos</div><div class="v"><span class="dash"></span></div>
+        <div class="l">Produto novo</div><div class="v"><span class="dash"></span></div>
+        <div class="l">VSL nova</div><div class="v"><span class="dash"></span></div>
+        <div class="l">Preço</div><div class="v"><span class="dash"></span></div>
+        <div class="l">Checkout</div><div class="v"><span class="dash"></span></div>
+        <div class="l">Anúncio</div><div class="v"><span class="dash"></span></div>
+      </div>
+    </div>
+<div id="n-wave" class="card">
+      <div class="ch">
+        <div class="nm"><span class="st eq"></span>Wave</div>
+        <div class="right"><span class="dt">15/12</span></div>
+      </div>
+      <div class="rows">
+        <div class="l">Rotação</div><div class="v"><span class="nw"><span class="pdot" style="--pc:#E8613C">Soda Burn</span>&nbsp;<b>100%</b></span> <span class="mut nw">(15/12&nbsp;10:00)</span><span class="ln">VSL 1 56,7% · VSL 2 43,3% (eram 53,3% e 46,7%)</span> <a class="lk" href="https://lisa.ovelho.pro/r/2b65203d-3b03-483a-a9b7-cbd85e8d22b9" target="_blank" rel="noopener">link da rotação</a></div>
+        <div class="l">Página/front</div><div class="v">mesmas duas páginas de 14/12 (healthtoday1.com)</div>
+        <div class="l">Ads ativos</div><div class="v"><a class="lk" href="https://www.facebook.com/ads/library/?active_status=active&amp;ad_type=all&amp;country=ALL&amp;q=lp.thewellroutine.online&amp;search_type=keyword_unordered&amp;sort_data[mode]=total_impressions&amp;sort_data[direction]=desc" target="_blank" rel="noopener">lp.thewellroutine.online</a> 0 <span class="mut">(eram&nbsp;960)</span><br><a class="lk" href="https://www.facebook.com/ads/library/?active_status=active&amp;ad_type=all&amp;country=ALL&amp;q=heathhub.us&amp;search_type=keyword_unordered&amp;sort_data[mode]=total_impressions&amp;sort_data[direction]=desc" target="_blank" rel="noopener">heathhub.us</a> ~120 <span class="mut">(eram&nbsp;~96&nbsp;em&nbsp;14/12)</span></div>
+        <div class="l">Produto novo</div><div class="v">não</div>
+        <div class="l">VSL nova</div><div class="v">não</div>
+        <div class="l">Preço</div><div class="v"><span class="dash"></span></div>
+        <div class="l">Checkout</div><div class="v">CartPanda <span class="mut">(final não verificado)</span></div>
+        <div class="l">Anúncio</div><div class="v"><span class="dash"></span></div>
+      </div>
+    </div>
+<div id="n-iron" class="card chg">
+      <div class="ch">
+        <div class="nm"><span class="st on"></span>Iron</div>
+        <div class="right"><span class="tag on">mudou</span><span class="dt">15/12</span></div>
+      </div>
+      <div class="rows">
+        <div class="l">Rotação</div><div class="v"><span class="nw"><span class="pdot" style="--pc:#8a8f98">produto não confirmado</span>&nbsp;<b>100%</b></span> <span class="mut nw">(15/12&nbsp;20:33)</span><span class="ln">front novo fb-sh804 · 77 de 77 acessos válidos</span> <a class="lk" href="https://lisa.ovelho.pro/p/c77f9550-3720-4562-8a2d-d01f3ca1adb6" target="_blank" rel="noopener">link da rotação</a></div>
+        <div class="l m">Página/front</div><div class="v m">mudou: saiu o front fb-hf804 (98,7% e 1,3% em 14/12 22:00) e entrou o fb-sh804, que foi de 55,7% (15/12 10:00) a 100%</div>
+        <div class="l">Ads ativos</div><div class="v"><a class="lk" href="https://www.facebook.com/ads/library/?active_status=active&amp;ad_type=all&amp;country=ALL&amp;q=formgaze.com&amp;search_type=keyword_unordered&amp;sort_data[mode]=total_impressions&amp;sort_data[direction]=desc" target="_blank" rel="noopener">formgaze.com</a> ~370 <span class="mut">(eram&nbsp;560&nbsp;em&nbsp;09/12)</span></div>
+        <div class="l">Produto novo</div><div class="v">não verificável <span class="mut">(a troca de URL não confirma troca de produto)</span></div>
+        <div class="l m">VSL nova</div><div class="v m">sim, o vídeo da página de hoje é diferente do das duas variantes de 14/12</div>
+        <div class="l">Preço</div><div class="v"><span class="dash"></span></div>
+        <div class="l">Checkout</div><div class="v"><span class="dash"></span></div>
+        <div class="l">Anúncio</div><div class="v"><span class="dash"></span></div>
+      </div>
+    </div>
+<div id="n-acharaf" class="card">
+      <div class="ch">
+        <div class="nm"><span class="st eq"></span>Acharaf</div>
+        <div class="right"><span class="dt">15/12</span></div>
+      </div>
+      <div class="rows">
+        <div class="l">Rotação</div><div class="v">sem rotação</div>
+        <div class="l">Página/front</div><div class="v"><span class="dash"></span></div>
+        <div class="l">Ads ativos</div><div class="v"><a class="lk" href="https://www.facebook.com/ads/library/?active_status=active&amp;ad_type=all&amp;country=ALL&amp;q=nextlife.site&amp;search_type=keyword_unordered&amp;sort_data[mode]=total_impressions&amp;sort_data[direction]=desc" target="_blank" rel="noopener">nextlife.site</a> ~2.800 <span class="mut">(eram&nbsp;~9.300&nbsp;em&nbsp;11/12)</span><br><a class="lk" href="https://www.facebook.com/ads/library/?active_status=active&amp;ad_type=all&amp;country=ALL&amp;q=go-pixelora.site&amp;search_type=keyword_unordered&amp;sort_data[mode]=total_impressions&amp;sort_data[direction]=desc" target="_blank" rel="noopener">go-pixelora.site</a> ~4.700 <span class="mut">(~4.900)</span><br><a class="lk" href="https://www.facebook.com/ads/library/?active_status=active&amp;ad_type=all&amp;country=ALL&amp;q=wellnesstherapy.digital&amp;search_type=keyword_unordered&amp;sort_data[mode]=total_impressions&amp;sort_data[direction]=desc" target="_blank" rel="noopener">wellnesstherapy.digital</a> ~1.000 <span class="mut">(~3.400)</span><br><span class="mut">go-stonepathway, purehealthnest, forcecore e go-bodyharmony: 0</span></div>
+        <div class="l">Produto novo</div><div class="v"><span class="dash"></span></div>
+        <div class="l">VSL nova</div><div class="v"><span class="dash"></span></div>
+        <div class="l">Preço</div><div class="v"><span class="dash"></span></div>
+        <div class="l">Checkout</div><div class="v"><span class="dash"></span></div>
+        <div class="l">Anúncio</div><div class="v"><span class="dash"></span></div>
+      </div>
+    </div>
+<div id="n-futhold-nervos" class="card">
+      <div class="ch">
+        <div class="nm"><span class="st eq"></span>Futhold <span class="sb">· nervos</span></div>
+        <div class="right"><span class="dt">15/12</span></div>
+      </div>
+      <div class="rows">
+        <div class="l">Rotação</div><div class="v"><span class="mut">sem leitura · dados de 08/12</span></div>
+        <div class="l">Página/front</div><div class="v"><span class="dash"></span></div>
+        <div class="l">Ads ativos</div><div class="v"><span class="dash"></span></div>
+        <div class="l">Produto novo</div><div class="v"><span class="dash"></span></div>
+        <div class="l">VSL nova</div><div class="v"><span class="dash"></span></div>
+        <div class="l">Preço</div><div class="v"><span class="dash"></span></div>
+        <div class="l">Checkout</div><div class="v"><span class="dash"></span></div>
+        <div class="l">Anúncio</div><div class="v"><span class="dash"></span></div>
+      </div>
+    </div>
+<div id="n-futhold-slimzol" class="card">
+      <div class="ch">
+        <div class="nm"><span class="st eq"></span>Futhold <span class="sb">· Slimzol</span></div>
+        <div class="right"><span class="dt">15/12</span></div>
+      </div>
+      <div class="rows">
+        <div class="l">Rotação</div><div class="v"><span class="mut">sem leitura · dados de 08/12</span></div>
+        <div class="l">Página/front</div><div class="v"><span class="dash"></span></div>
+        <div class="l">Ads ativos</div><div class="v"><span class="dash"></span></div>
+        <div class="l">Produto novo</div><div class="v"><span class="dash"></span></div>
+        <div class="l">VSL nova</div><div class="v"><span class="dash"></span></div>
+        <div class="l">Preço</div><div class="v"><span class="dash"></span></div>
+        <div class="l">Checkout</div><div class="v"><span class="dash"></span></div>
+        <div class="l">Anúncio</div><div class="v"><span class="dash"></span></div>
+      </div>
+    </div>
+<div id="n-pareto" class="card">
+      <div class="ch">
+        <div class="nm"><span class="st eq"></span>Pareto <span class="sb">· SodaTide</span></div>
+        <div class="right"><span class="dt">15/12</span></div>
+      </div>
+      <div class="rows">
+        <div class="l">Rotação</div><div class="v"><span class="mut">sem leitura · o link da rotação não abriu (404)</span></div>
+        <div class="l">Página/front</div><div class="v"><span class="dash"></span></div>
+        <div class="l">Ads ativos</div><div class="v"><a class="lk" href="https://www.facebook.com/ads/library/?active_status=active&amp;ad_type=all&amp;country=ALL&amp;q=activatemycelium&amp;search_type=keyword_unordered&amp;sort_data[mode]=total_impressions&amp;sort_data[direction]=desc" target="_blank" rel="noopener">activatemycelium</a> 0 <span class="mut">(0&nbsp;em&nbsp;07/12)</span></div>
+        <div class="l">Produto novo</div><div class="v"><span class="dash"></span></div>
+        <div class="l">VSL nova</div><div class="v"><span class="dash"></span></div>
+        <div class="l">Preço</div><div class="v"><span class="dash"></span></div>
+        <div class="l">Checkout</div><div class="v"><span class="dash"></span></div>
+        <div class="l">Anúncio</div><div class="v"><span class="dash"></span></div>
+      </div>
+    </div>
+<div id="n-kevin" class="card">
+      <div class="ch">
+        <div class="nm"><span class="st eq"></span>Kevin</div>
+        <div class="right"><span class="dt">15/12</span></div>
+      </div>
+      <div class="rows">
+        <div class="l">Rotação</div><div class="v"><span class="mut">sem leitura · o link da rotação não abriu (404)</span></div>
+        <div class="l">Página/front</div><div class="v"><span class="dash"></span></div>
+        <div class="l">Ads ativos</div><div class="v"><a class="lk" href="https://www.facebook.com/ads/library/?active_status=active&amp;ad_type=all&amp;country=ALL&amp;q=metalmecanicabahiaquick.com&amp;search_type=keyword_unordered&amp;sort_data[mode]=total_impressions&amp;sort_data[direction]=desc" target="_blank" rel="noopener">metalmecanicabahiaquick.com</a> ~11 <span class="mut">(~280)</span><br><a class="lk" href="https://www.facebook.com/ads/library/?active_status=active&amp;ad_type=all&amp;country=ALL&amp;q=cimcomercialapex.com&amp;search_type=keyword_unordered&amp;sort_data[mode]=total_impressions&amp;sort_data[direction]=desc" target="_blank" rel="noopener">cimcomercialapex.com</a> ~12 <span class="mut">(~10)</span><br><a class="lk" href="https://www.facebook.com/ads/library/?active_status=active&amp;ad_type=all&amp;country=ALL&amp;q=fontandbundle.com&amp;search_type=keyword_unordered&amp;sort_data[mode]=total_impressions&amp;sort_data[direction]=desc" target="_blank" rel="noopener">fontandbundle.com</a> ~15 <span class="mut">(~6)</span><br><a class="lk" href="https://www.facebook.com/ads/library/?active_status=active&amp;ad_type=all&amp;country=ALL&amp;q=buckbrushpro.com&amp;search_type=keyword_unordered&amp;sort_data[mode]=total_impressions&amp;sort_data[direction]=desc" target="_blank" rel="noopener">buckbrushpro.com</a> 0 <span class="mut">(~74)</span> · <a class="lk" href="https://www.facebook.com/ads/library/?active_status=active&amp;ad_type=all&amp;country=ALL&amp;q=anayaescapecircle.com&amp;search_type=keyword_unordered&amp;sort_data[mode]=total_impressions&amp;sort_data[direction]=desc" target="_blank" rel="noopener">anayaescapecircle.com</a> 0 <span class="mut">(0)</span><br><span class="mut">comparação com 06/12</span></div>
+        <div class="l">Produto novo</div><div class="v"><span class="dash"></span></div>
+        <div class="l">VSL nova</div><div class="v"><span class="dash"></span></div>
+        <div class="l">Preço</div><div class="v"><span class="dash"></span></div>
+        <div class="l">Checkout</div><div class="v"><span class="dash"></span></div>
+        <div class="l">Anúncio</div><div class="v"><span class="dash"></span></div>
+      </div>
+    </div>
+  </div>
+</div>
+</div>
 </div>
 <script>
 (function(){
@@ -400,6 +553,21 @@
     });
   });
   if(location.hash.indexOf('#det-')===0) setOpen(location.hash.slice(1),true);
+})();
+</script>
+<script>
+(function(){
+  var dias=[].slice.call(document.querySelectorAll('.dia')),tabs=[].slice.call(document.querySelectorAll('.tabs button'));
+  function show(id,push){
+    dias.forEach(function(d){d.classList.toggle('on',d.id===id)});
+    tabs.forEach(function(b){var on=b.dataset.dia===id;b.classList.toggle('on',on);b.setAttribute('aria-selected',on)});
+    document.title=id==='dia-1512'?'Update 15/12':'Update 14/12';
+    if(push)history.replaceState(null,'','#'+id);
+    window.scrollTo(0,0);
+  }
+  tabs.forEach(function(b){b.addEventListener('click',function(){show(b.dataset.dia,true)})});
+  var h=location.hash.slice(1);
+  show(h==='dia-1412'||h.indexOf('det-')===0?'dia-1412':'dia-1512',false);
 })();
 </script>
 </body>
